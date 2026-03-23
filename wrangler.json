@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "frontier-moto-form",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "8788c439-4932-4b0d-a9a8-4fb22ade41ed",
+			"database_name": "frontier-moto-form"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
